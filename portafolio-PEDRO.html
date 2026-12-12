@@ -4,71 +4,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio de Pedro Gonzalez</title>
-    <!-- Enlace a Bootstrap CSS -->
-    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Raleway', sans-serif;
-        }
-
-        .portfolio-table img {
-            width: 100%;
-            height: auto;
-            max-width: 400px;
-        }
-
-        .table th,
-        .table td {
-            vertical-align: middle;
-        }
-
-        .back-link {
-            margin-top: 20px;
-        }
-    </style>
+    <title>Portafolio de Pedro Luis González Tersek, QA Analyst</title>
+    <meta name="description"
+        content="Trabajo de Pedro Luis González Tersek en QA: agente de IA para QA, certificaciones en banca, retail y sector público, y proyectos personales.">
+    <meta name="theme-color" content="#14213d">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Portafolio de Pedro Luis González Tersek">
+    <meta property="og:image" content="https://pgonzalez19.github.io/CV-Pedro_Gonzalez/assets/img/pedro-gonzalez.jpg">
+    <meta property="og:locale" content="es_CL">
+    <link rel="canonical" href="https://pgonzalez19.github.io/CV-Pedro_Gonzalez/portafolio-PEDRO.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/site.css">
 </head>
 
 <body>
-    <div class="container mt-5">
-        <h1 class="text-center mb-4">Portafolio Curricular</h1>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-        <!-- Tabla con proyectos -->
-        <div class="table-responsive">
-            <table class="table table-bordered portfolio-table">
-                <thead class="thead-dark">
-                    <tr>
-                        <th>Nombre del Proyecto</th>
-                        <th>Captura de Pantalla</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>CV Pedro Gonzalez</td>
-                        <td><a href="cv-desafio-final-PEDRO.html"><img src="assets/img-PEDRO/Capture%20CV%20Pedro%20Gonzalez.png" alt="Captura del CV de Pedro Gonzalez"></a></td>
-                    </tr>
-                    <tr>
-                        <td>Modulo 2</td>
-                        <td>En desarrollo</td>
-                    </tr>
-                    <tr>
-                        <td>Modulo 3</td>
-                        <td>En desarrollo</td>
-                    </tr>
-                </tbody>
-            </table>
+    <nav class="site-nav" aria-label="Principal">
+        <div class="container">
+            <a class="brand" href="index.html">Pedro González Tersek</a>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cv-desafio-final-PEDRO.html">CV</a></li>
+                <li><a href="portafolio-PEDRO.html" aria-current="page">Portafolio</a></li>
+                <li><a href="https://www.linkedin.com/in/pedro-luis-gonzalez-tersek-86684b97" rel="noopener">LinkedIn</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="contenido">
+        <header class="hero container">
+            <h1 class="display">Portafolio</h1>
+            <p class="lede">Una selección de mi trabajo en calidad de software. Casi todo pertenece a clientes y empleadores, así que describo qué se hizo sin mostrar código ni datos internos.</p>
+        </header>
+
+        <div class="band">
+            <div class="container work">
+                <article aria-labelledby="p-agente">
+                    <div>
+                        <h2 id="p-agente">Agente de IA para QA</h2>
+                        <p class="kind">Banco BICE</p>
+                    </div>
+                    <div>
+                        <p>Diseño y evoluciono un agente que apoya el trabajo de QA siguiendo la normativa del banco.</p>
+                        <ul>
+                            <li>Analiza historias de usuario y señala qué información falta antes de probar.</li>
+                            <li>Propone casos de prueba y escenarios Gherkin por cada criterio de aceptación.</li>
+                            <li>Apoya la automatización, la ejecución en ambiente QA y la evidencia.</li>
+                            <li>Un analista valida cada resultado y decide el GO / NO-GO; el agente no registra defectos por sí solo.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article aria-labelledby="p-banca">
+                    <div>
+                        <h2 id="p-banca">Certificación en banca y tarjetas</h2>
+                        <p class="kind">Banco BICE, Solventa, CANTV</p>
+                    </div>
+                    <div>
+                        <p>Pruebas funcionales, de integración y de regresión en proyectos de medios de pago y banca.</p>
+                        <ul>
+                            <li>Nuevo core de tarjetas y migración de cartera de tarjetas.</li>
+                            <li>Lanzamiento de una tarjeta de crédito internacional, con liderazgo de la certificación QA.</li>
+                            <li>Límites de transferencias, avances y renegociación.</li>
+                            <li>Plataforma transaccional con bancos: switch, mensajería ISO 8583, conciliación y reversos.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article aria-labelledby="p-retail">
+                    <div>
+                        <h2 id="p-retail">Retail y POS</h2>
+                        <p class="kind">Multitiendas Corona</p>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Renovación de la plataforma financiera y certificación del POS NCR.</li>
+                            <li>Integración de autenticación con el sistema POS.</li>
+                            <li>Tarjeta de crédito de la tienda y sitio web.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article aria-labelledby="p-publico">
+                    <div>
+                        <h2 id="p-publico">Beneficios del sector público</h2>
+                        <p class="kind">IPS y ChileAtiende</p>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Bono Ayuda Familiar 2019 y Bono Ayuda Permanente 2020, en web y Android.</li>
+                            <li>Diseño y ejecución de casos de prueba con Kanban.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article aria-labelledby="p-sitio">
+                    <div>
+                        <h2 id="p-sitio">Este sitio</h2>
+                        <p class="kind"><span class="tag">Código abierto</span></p>
+                    </div>
+                    <div>
+                        <p>HTML y CSS propios, adaptado a móvil, accesible por teclado y con una versión de impresión del CV pensada para PDF. Publicado con GitHub Pages.</p>
+                        <p><a href="https://github.com/PGONZALEZ19/CV-Pedro_Gonzalez" rel="noopener">Ver el código en GitHub</a></p>
+                    </div>
+                </article>
+            </div>
         </div>
 
-        <div class="text-center back-link">
-            <a href="cv-desafio-final-PEDRO.html" class="btn btn-primary mx-2">Ver CV</a> 
-            <a href="index.html" class="btn btn-secondary mx-2">Ver Biografía</a>
-        </div>
-    </div>
+        <section class="container section" aria-labelledby="mas">
+            <h2 class="section-head" id="mas">Más detalle</h2>
+            <p>La experiencia completa, con fechas y herramientas, está en mi CV.</p>
+            <div class="actions">
+                <a class="btn" href="cv-desafio-final-PEDRO.html">Ver mi CV</a>
+                <a class="btn btn-quiet" href="mailto:ptersek@gmail.com">Escribirme</a>
+            </div>
+        </section>
+    </main>
 
-    <!-- Enlaces a Bootstrap JS y dependencias -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <footer class="site-footer">
+        <div class="container">
+            <p>Pedro Luis González Tersek, Región Metropolitana, Chile</p>
+            <p>Actualizado en diciembre de 2026</p>
+        </div>
+    </footer>
 </body>
 
 </html>
