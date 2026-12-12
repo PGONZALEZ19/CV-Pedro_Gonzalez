@@ -2,9 +2,9 @@
 
 Sitio publicado con GitHub Pages desde la rama `main`, carpeta raíz.
 
-- **CV:** https://pgonzalez19.github.io/Tareas-Desafio-Latam/cv-desafio-final-PEDRO.html
-- **Biografía:** https://pgonzalez19.github.io/Tareas-Desafio-Latam/
-- **Portafolio:** https://pgonzalez19.github.io/Tareas-Desafio-Latam/portafolio-PEDRO.html
+- **CV:** https://pgonzalez19.github.io/CV-Pedro_Gonzalez/cv-desafio-final-PEDRO.html
+- **Biografía:** https://pgonzalez19.github.io/CV-Pedro_Gonzalez/
+- **Portafolio:** https://pgonzalez19.github.io/CV-Pedro_Gonzalez/portafolio-PEDRO.html
 - **LinkedIn:** https://www.linkedin.com/in/pedro-luis-gonzalez-tersek-86684b97
 
 ## Sobre el CV
